@@ -106,8 +106,11 @@ ich:directMitigates rdf:type owl:ObjectProperty ;
 
 ###  https://w3id.org/crima-ontology/ich#isAbout
 ich:isAbout rdf:type owl:ObjectProperty ;
-            rdfs:range ich:ImpactChainConnection ,
-                       ich:ImpactChainFactor ;
+            rdfs:range [ rdf:type owl:Class ;
+                               owl:unionOf ( ich:ImpactChainConnection
+                                             ich:ImpactChainFactor
+                                           )
+                             ] ;
             rdfs:isDefinedBy <https://repository.ifla.org/rest/api/core/bitstreams/3016edd2-d431-4d27-84f9-33d6821f5203/content> ,
                              """\"Definition of FRBROO A Conceptual Model for Bibliographic Information in Object-Oriented Formalism\"
 

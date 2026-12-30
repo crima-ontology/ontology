@@ -75,7 +75,7 @@ cclc:CORINE-Class_level2 rdf:type owl:Class ;
                                          ] ,
                                          [ rdf:type owl:Restriction ;
                                            owl:onProperty skos:narrower ;
-                                           owl:allValuesFrom cclc:CORINE-Class_level2
+                                           owl:allValuesFrom cclc:CORINE-Class_level3
                                          ] .
 
 
